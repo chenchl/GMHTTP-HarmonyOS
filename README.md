@@ -7,7 +7,7 @@ HarmonyOS 应用开发。
 
 ## 功能特性
 
-- 支持 GET/POST/PUT/DELETE HTTP 方法
+- 支持 GET/POST/PUT/DELETE/HEAD/PATCH HTTP 方法
 - 支持 String/JSON/multipart-form-data/ArrayBuffer 多种数据格式
 - 完整支持 SSL/TLS 及国密协议（TLCP），支持单/双向证书认证
 - 支持Accept-Encoding压缩(gzip、deflate算法)
@@ -95,7 +95,7 @@ GMHttp.cancelRequest(requestId);
 
 ```typescript
 // HTTP方法枚举
-export type HttpMethod = 'GET' | 'POST' | 'PUT' | 'DELETE';
+export type HttpMethod = 'GET' | 'POST' | 'PUT' | 'DELETE' | 'HEAD' | 'PATCH';
 
 // 请求头接口
 export type HttpHeaders = { [key: string]: string; };
