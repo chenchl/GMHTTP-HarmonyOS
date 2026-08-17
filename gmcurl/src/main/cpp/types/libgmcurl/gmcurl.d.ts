@@ -1,7 +1,7 @@
 /**
  * HTTP方法枚举
  */
-export type HttpMethod = 'GET' | 'POST' | 'PUT' | 'DELETE';
+export type HttpMethod = 'GET' | 'POST' | 'PUT' | 'DELETE' | 'HEAD' | 'PATCH';
 
 /**
  * HTTP请求头接口
@@ -103,7 +103,7 @@ export interface HttpRequestOptions {
   url: string;
 
   /**
-   * HTTP方法 'GET' | 'POST' | 'PUT' | 'DELETE'
+   * HTTP方法 'GET' | 'POST' | 'PUT' | 'DELETE' | 'HEAD' | 'PATCH'
    */
   method?: HttpMethod;
 
